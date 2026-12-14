@@ -11,6 +11,12 @@
 - 点「打开贺卡」可以填写收件人和祝福语。托管至 HTTPS 后，可以复制贺卡链接发给朋友。
 - 点「开启音乐」播放原创配乐。可选的摄像头手势需要联网和相机权限。
 
-## 灵感来源
+<a name="wechat-support"></a>
 
-参考了[大卫·戴的抖音视频](https://www.douyin.com/video/7712012515467955675)展示的 [Aurora Noël](https://github.com/wdaaaa/aurora-noel)。本项目使用单文件 HTML 和 Canvas 实现动画，礼盒、相框和雪山等画面元素均由代码绘制。
+## 微信赞赏
+
+喜欢这个小作品的话，欢迎用微信扫一扫支持。谢谢你看到这里。
+
+<img src="assets/wechat-appreciation.jpg" alt="微信赞赏码" width="360">
+
+[查看赞赏码原图](assets/wechat-appreciation.jpg)
